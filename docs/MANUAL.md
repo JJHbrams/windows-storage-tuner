@@ -9,7 +9,7 @@
 
 | 단계 | 할 일 |
 |---|---|
-| 1 | [Releases](https://github.com/JJHbrams/window-storage-tuner/releases)에서 `winstun-<버전>-x86_64-windows.zip`을 받습니다 |
+| 1 | [Releases](https://github.com/JJHbrams/windows-storage-tuner/releases)에서 `winstun-<버전>-x86_64-windows.zip`을 받습니다 |
 | 2 | 원하는 폴더에 압축을 풉니다 (예: `C:\Tools\winstun\`) |
 | 3 | (선택) 그 폴더를 `PATH`에 추가하면 어디서나 `winstun`으로 실행할 수 있습니다 |
 
@@ -145,8 +145,8 @@ winstun D:\ -d 4 -r --no-browser
 ## 8. 소스에서 빌드
 
 ```powershell
-git clone https://github.com/JJHbrams/window-storage-tuner
-cd window-storage-tuner\winstun-rs
+git clone https://github.com/JJHbrams/windows-storage-tuner
+cd windows-storage-tuner\winstun-rs
 cargo build --release
 .\target\release\winstun.exe --help
 ```

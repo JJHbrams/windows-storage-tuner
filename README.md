@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/JJHbrams/window-storage-tuner/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/JJHbrams/window-storage-tuner?color=f0a030"></a>
+  <a href="https://github.com/JJHbrams/windows-storage-tuner/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/JJHbrams/windows-storage-tuner?color=f0a030"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4">
   <img alt="Size" src="https://img.shields.io/badge/exe-~0.5%20MB-2ea44f">
   <img alt="Rust" src="https://img.shields.io/badge/built%20with-Rust-b7410e">
@@ -35,7 +35,7 @@
 
 ## Quick start
 
-1. Download `winstun-<version>-x86_64-windows.zip` from **[Releases](https://github.com/JJHbrams/window-storage-tuner/releases/latest)** and unzip it.
+1. Download `winstun-<version>-x86_64-windows.zip` from **[Releases](https://github.com/JJHbrams/windows-storage-tuner/releases/latest)** and unzip it.
 2. Then run it one of these ways:
 
 ```powershell
@@ -105,8 +105,8 @@ Each directory listing already includes every file's NTFS file ID, so hardlink d
 ## Build from source
 
 ```powershell
-git clone https://github.com/JJHbrams/window-storage-tuner
-cd window-storage-tuner\winstun-rs
+git clone https://github.com/JJHbrams/windows-storage-tuner
+cd windows-storage-tuner\winstun-rs
 cargo build --release      # → target\release\winstun.exe
 ```
 
